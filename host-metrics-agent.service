@@ -1,0 +1,16 @@
+[Unit]
+Description=G-Tech host metrics + database health agent (APK System gauges)
+Documentation=https://github.com/G-Tech-marksman/gtech-it
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+Environment=HOST_METRICS_BIND=0.0.0.0
+Environment=HOST_METRICS_PORT=9876
+ExecStart=/usr/bin/python3 /opt/host-metrics-agent/host_metrics_agent.py
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
