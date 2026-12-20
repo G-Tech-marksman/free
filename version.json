@@ -1,0 +1,7 @@
+{
+  "versionName": "1.40-public-update-channel",
+  "versionCode": 43,
+  "apk": "Build-Hub-debug.apk",
+  "channel": "https://raw.githubusercontent.com/G-Tech-marksman/free/main/buildhub",
+  "releaseTag": "buildhub"
+}
